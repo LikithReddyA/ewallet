@@ -1,6 +1,6 @@
 import 'package:ewallet/config/routes/router_paths.dart';
 import 'package:ewallet/shared/widgets/app_loader.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:ewallet/core/utils/validators/email_validator.dart';

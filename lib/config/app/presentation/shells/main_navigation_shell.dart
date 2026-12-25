@@ -1,5 +1,5 @@
 import 'package:ewallet/core/widgets/app_bottom_navigation_bar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class MainNavigationShell extends StatelessWidget {

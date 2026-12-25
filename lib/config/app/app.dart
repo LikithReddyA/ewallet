@@ -7,7 +7,7 @@ import 'package:ewallet/features/auth/presentation/bloc/auth_event.dart';
 import 'package:ewallet/features/settings/domain/entities/app_theme_mode.dart';
 import 'package:ewallet/features/settings/presentation/bloc/theme_cubit.dart';
 import 'package:ewallet/features/settings/presentation/bloc/theme_state.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class App extends StatelessWidget {
